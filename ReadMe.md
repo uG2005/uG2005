@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science undergraduate at IIIT-Delhi with a strong interest in machine learning, systems engineering, and building scalable software.<br><br>I enjoy designing efficient algorithms, implementing end-to-end ML pipelines, and contributing to open-source projects. My work spans areas such as deep learning experimentation, backend development, and system-level programming.<br><br>I am actively exploring opportunities to apply research-driven approaches to real-world problems and collaborate on impactful engineering projects.
+Electronics and VLSI undergraduate at IIIT-Delhi with a strong interest in Digital and low level circuit design and building various other electronic and vlsi designs.<br><br>I enjoy custom layout designing and studying quantum physics<br><br>I am actively exploring opportunities to apply research-driven approaches to real-world problems and collaborate on impactful engineering projects.
 
 
 ## 🌐 Socials:
